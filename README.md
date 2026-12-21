@@ -30,4 +30,4 @@ python3 tools/evaluate.py DATASET_DIRECTORY results.json e2r4=models/e2r4_ssd.tf
 
 This is a research release for FTC teams. The underlying model was fine-tuned using robot-camera frames, synthetic renders, and ball-free negatives. Do not treat the included model as a replacement for testing on your own robot and field.
 
-The tools reference external dependencies and models with their own terms; see their upstream documentation before redistributing derived work. This repository is released under the MIT Licence; see [`LICENSE`](LICENSE). Dependencies (for example Ultralytics, which `tools/teacher_label.py` imports) and the source datasets keep their own licences.
+The tools reference external dependencies and models with their own terms; see their upstream documentation before redistributing derived work. This repository is released under the MIT + NO CLAUDE Licence (MITNC-1.0); see [`LICENSE`](LICENSE). Dependencies (for example Ultralytics, which `tools/teacher_label.py` imports) and the source datasets keep their own licences.
